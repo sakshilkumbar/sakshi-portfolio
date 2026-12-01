@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Sakshi L Kumbar, Computer Science Engineering student and aspiring software developer.">
+  <title>Sakshi L Kumbar | Frontend & Software Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home">SK<span>.</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact" class="nav-cta">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> COMPUTER SCIENCE ENGINEERING · 2027</p>
+        <h1>Hi, I'm <span>Sakshi</span>.<br> I build for the web.</h1>
+        <p class="hero-text">A Computer Science Engineering student interested in frontend development, software engineering, and using technology to solve real-world problems.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button secondary" href="mailto:sakshilkumbar@gmail.com">Get in touch</a>
+        </div>
+        <div class="social-links">
+          <a href="https://github.com/sakshilkumbar" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/sakshi-l-kumbar-9b485b35a/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="card-orbit orbit-one"></div><div class="card-orbit orbit-two"></div>
+        <div class="monogram">S<span>K</span></div>
+        <div class="hero-card-bottom"><span>CURIOUS BY NATURE</span><span>ALWAYS LEARNING ✳</span></div>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-label">01 / ABOUT ME</div>
+      <div class="section-content about-grid">
+        <h2>Learning, building<br>and <span>growing.</span></h2>
+        <div>
+          <p class="lead">I'm pursuing a BE in Computer Science and Engineering at Visvesvaraya Technological University (VTU), with an expected graduation in 2027.</p>
+          <p>I enjoy turning ideas into useful applications and strengthening my skills through hands-on projects. I'm currently looking for an opportunity to learn from a development team, contribute to real products, and grow as a frontend or software developer.</p>
+          <div class="mini-facts">
+            <div><strong>2027</strong><span>Expected graduation</span></div>
+            <div><strong>8.0</strong><span>CGPA (as shared)</span></div>
+            <div><strong>2</strong><span>Featured projects</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-label">02 / SKILLS</div>
+        <div class="section-content">
+          <h2>Tools I work <span>with.</span></h2>
+          <p class="section-intro">My current toolkit, built through coursework and project practice.</p>
+          <div class="skill-groups">
+            <div class="skill-card"><span class="skill-number">01</span><h3>Frontend</h3><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
+            <div class="skill-card"><span class="skill-number">02</span><h3>Programming</h3><div class="tags"><span>Python</span><span>Java (Basics)</span></div></div>
+            <div class="skill-card"><span class="skill-number">03</span><h3>Database & Tools</h3><div class="tags"><span>SQL</span><span>PostgreSQL</span><span>GitHub</span><span>Postman</span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-label">03 / SELECTED WORK</div>
+      <div class="section-content">
+        <div class="projects-heading"><div><h2>Things I've <span>built.</span></h2><p class="section-intro">A selection of academic and personal project work.</p></div><a class="text-link" href="https://github.com/sakshilkumbar" target="_blank" rel="noreferrer">More on GitHub ↗</a></div>
+        <article class="project">
+          <div class="project-index">PROJECT 01</div>
+          <div class="project-main"><h3>CivicAI</h3><p class="project-type">AI-assisted civic issue reporting platform</p><p>A platform concept that lets citizens report civic cleanliness issues using photos and location details, with an authority-facing dashboard to review reports and track cleanup progress.</p><div class="tags"><span>Python</span><span>Flask</span><span>YOLOv8</span><span>HTML/CSS/JS</span><span>Database</span></div></div>
+          <a class="project-arrow" href="https://github.com/sakshilkumbar/CivicAI" target="_blank" rel="noreferrer" aria-label="View CivicAI on GitHub">↗</a>
+        </article>
+        <article class="project">
+          <div class="project-index">PROJECT 02</div>
+          <div class="project-main"><h3>IT Helpdesk Management System</h3><p class="project-type">Role-based issue management application</p><p>An application concept for managing employee IT complaints through Employee, L1, L2, and Admin roles, using an API backend and a relational database.</p><div class="tags"><span>FastAPI</span><span>Python</span><span>PostgreSQL</span><span>SQLAlchemy</span><span>JWT</span></div></div>
+          <span class="project-arrow" aria-hidden="true">↗</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-inner">
+        <div class="section-label">04 / CONTACT</div>
+        <div class="section-content">
+          <p class="eyebrow">HAVE AN OPPORTUNITY?</p>
+          <h2>Let's build something<br><span>meaningful.</span></h2>
+          <p class="section-intro">I'm interested in frontend and software development internship opportunities.</p>
+          <a class="button primary" href="mailto:sakshilkumbar@gmail.com">Email me ↗</a>
+          <div class="contact-details"><a href="mailto:sakshilkumbar@gmail.com">sakshilkumbar@gmail.com</a><span>·</span><a href="tel:+918762757199">+91 8762757199</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer"><a class="logo" href="#home">SK<span>.</span></a><p>Designed and built by Sakshi L Kumbar · 2026</p><a href="#home">Back to top ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
